@@ -1,0 +1,35 @@
+--- Sample 1 ---
+Customer email : Hi, I was charged twice on my last invoice, can you please check this?
+Detected category : billing
+Mode : mock
+Suggested reply :
+Thank you for reaching out about your billing concern. We've located your account and are reviewing the charge in question. We'll email you a full breakdown within 24 hours. If anything looks incorrect, we'll issue a correction right away.
+
+--- Sample 2 ---
+Customer email : I want a refund for my last order, the product arrived damaged.
+Detected category : refund
+Mode : mock
+Suggested reply :
+We're sorry to hear this didn't work out. Your refund request has been received and is being processed. You should see the amount back in your original payment method within 5-7 business days. Let us know if you need anything else in the meantime.
+
+--- Sample 3 ---
+Customer email : The app keeps crashing every time I try to log in, please help.
+Detected category : technical_support
+Mode : mock
+Suggested reply :
+Thanks for letting us know about the issue you're experiencing. Our team is looking into it now. In the meantime, could you try clearing your cache and logging in again? We'll follow up shortly with a fix or next steps.
+
+--- Sample 4 ---
+Customer email : This is the second time my order has been delayed, I'm really unhappy with this service.
+Detected category : complaint
+Mode : mock
+Suggested reply :
+We're truly sorry to hear about your experience - this isn't the standard we hold ourselves to. A member of our team will personally follow up with you shortly to make this right.
+
+--- Sample 5 ---
+Customer email : Hi, what are your customer support hours and how do I contact you?
+Detected category : general_inquiry
+Mode : mock
+Suggested reply :
+Thanks for reaching out! Happy to help - could you share a couple more details so we can point you to the right information? In the meantime, you can also check our FAQ page for quick answers.
+
